@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.dll
+*.zip
+accessible_chess.py
+*_logic.py
+chess_board.py
+online_client.py
+server_config.py
